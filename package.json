@@ -1,0 +1,30 @@
+{
+  "name": "vesper-xadrez-bruxo",
+  "version": "1.0.0",
+  "description": "Vésper • Xadrez Bruxo em Three.js",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev": "vite --port 5186",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "portable": "npm run build && node portable.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "chess.js": "^1.4.0",
+    "peerjs": "^1.5.5",
+    "three": "^0.180.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.61.1",
+    "vite": "^7.3.8"
+  }
+}

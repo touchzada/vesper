@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#040c17"><title>Vésper • Xadrez Bruxo</title><link rel="icon" href="/estrela.svg"><link rel="preload" as="image" href="/vesper.png"></head>
+<body>
+<canvas id="world" aria-label="Tabuleiro de xadrez 3D"></canvas>
+<div id="shade"></div>
+<section id="lobby">
+  <div id="embers"></div><div id="menu"></div>
+</section>
+<section id="hud" hidden>
+ <div id="mark">Vésper</div>
+ <div id="turn" aria-live="polite"></div>
+ <aside id="players"></aside>
+ <aside id="ledger"></aside>
+ <div id="tools"></div>
+ <button id="skip" data-do="skip" class="text" hidden>Pular entrada ›</button>
+</section>
+<nav id="quick"></nav>
+<div id="modal" hidden><section role="dialog" aria-modal="true" aria-labelledby="question" id="dialog"></section></div>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>

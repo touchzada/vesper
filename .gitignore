@@ -1,0 +1,15 @@
+node_modules/
+dist/
+artifacts/
+coverage/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
+*.log
+*.rar
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
